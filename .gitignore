@@ -361,3 +361,4 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+/TestProject-DVD-Orama_Service-rest/Appsettings.Test.json
