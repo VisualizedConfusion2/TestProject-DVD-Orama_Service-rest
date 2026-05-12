@@ -1,6 +1,7 @@
 using DVD_Orama_Services_rest.Controllers;
 using DVD_Orama_Services_rest.Models.DTOs;
 using DVD_Orama_Services_rest.Repos.Interfaces;
+using DVD_Orama_Services_rest.Services;
 using Microsoft.AspNetCore.Mvc;
 using Moq;
 using Xunit;
@@ -10,12 +11,14 @@ namespace DVD_Orama_Tests
     public class MovieControllerTests
     {
         private readonly Mock<IMovieRepo> _mockRepo;
+        private readonly Mock<IMovieService> _mockService;
         private readonly MovieController _controller;
 
         public MovieControllerTests()
         {
             _mockRepo = new Mock<IMovieRepo>();
-            _controller = new MovieController(_mockRepo.Object);
+            _mockService = new Mock<IMovieService>();
+            _controller = new MovieController(_mockRepo.Object, _mockService.Object);
         }
 
         [Fact]
