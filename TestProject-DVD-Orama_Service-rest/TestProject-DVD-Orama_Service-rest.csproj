@@ -10,19 +10,23 @@
 
 	<ItemGroup>
 		<PackageReference Include="coverlet.collector" Version="6.0.2" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="9.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Configuration" Version="9.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" Version="9.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="9.0.16" />
 		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
 		<PackageReference Include="xunit" Version="2.9.2" />
 		<PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
 		<PackageReference Include="Moq" Version="4.20.70" />
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="9.0.15" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.15" />
+		<Reference Include="DVD-Orama_Services-rest">
+		  <HintPath>..\..\DVD-Orama_Services-rest\DVD-Orama_Services-rest\bin\Debug\net9.0\DVD-Orama_Services-rest.dll</HintPath>
+		</Reference>
 		<None Update="appsettings.Test.json">
 		<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
 		</None>
-	</ItemGroup>
-
-	<ItemGroup>
-		<ProjectReference Include="..\..\DVD-Orama_Services-rest\DVD-Orama_Services-rest\DVD-Orama_Services-rest.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
